@@ -1,4 +1,4 @@
-#SPING loC POC :
+SPING loC POC :
 
 Ce projet démontre comment utiliser les profils (@Profile) et les propriétés (app.properties) de Spring pour changer dynamiquement l'implémentation d'une application sans jamais modifier son code source (respect du principe OCP).
 
